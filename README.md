@@ -5,3 +5,4 @@
 
 *(Note: Enable only one script at a time in Tampermonkey).*
 
+<img width="1566" height="561" alt="image" src="https://github.com/user-attachments/assets/4fa77f3f-9d83-4882-8db7-fd5cfb0f7c4c" />
